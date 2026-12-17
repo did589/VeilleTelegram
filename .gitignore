@@ -1,0 +1,50 @@
+# Python et compilation
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+_internal/
+*.exe
+*.dll
+*.pyd
+*.zip
+
+# Données et secrets
+.env
+.env.*
+!.env.example
+*.session*
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.key
+*.pem
+config.local.*
+config.json
+credentials.json
+secrets.*
+exports/
+media/
+medias/
+data/
+enquetes/
+
+# Editeurs et OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Caches et données locales
+.venv_build/
+.venv*/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+*.tar.gz
+sessions/
+*.sqlite-journal
+*.csv
