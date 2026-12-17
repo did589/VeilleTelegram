@@ -1,0 +1,46 @@
+VEILLE TELEGRAM - GUIDE RAPIDE
+
+Lancer : ouvrir le dossier "VeilleTelegram" et double-cliquer sur VeilleTelegram.exe.
+Aucune installation n'est necessaire. Ne deplacez pas VeilleTelegram.exe hors de son dossier.
+
+1. PREMIERE UTILISATION - onglet Connexion
+   - Dossier d'enquete : choisissez ou creez un dossier. Tout y sera range (base de donnees,
+     medias, exports, journal).
+   - api_id et api_hash : identifiants PERSONNELS, a creer une fois sur https://my.telegram.org
+     (connexion avec votre numero, puis "API development tools"). Ne les partagez pas.
+   - Telephone : votre numero au format international, par exemple +33612345678.
+   - Identifiant de l'operateur : votre matricule ou vos initiales. Il est inscrit dans le
+     journal et dans chaque export.
+   - Cliquez sur "Se connecter a Telegram". Un code est envoye dans votre application Telegram :
+     saisissez-le dans la fenetre qui s'ouvre. Si votre compte a une verification en deux
+     etapes, le mot de passe est demande ensuite.
+
+2. CHOISIR LES SOURCES - onglet Sources
+   Cochez les canaux et groupes a surveiller. Seuls ceux que votre compte peut lire apparaissent.
+
+3. DEMARRER - onglet Collecte
+   - Ecoute en direct : enregistre chaque message des son arrivee. A choisir pour les groupes
+     ou les messages disparaissent. L'ordinateur doit rester allume, branche et connecte a internet.
+   - Collecte : releve l'historique, une fois ou a intervalle regulier.
+   - Cliquez sur "Demarrer". Pour finir, cliquez sur "Arreter et exporter".
+   - Ne lancez jamais l'outil deux fois en meme temps avec le meme compte.
+
+4. CONSULTER ET EXPORTER - onglet Donnees
+   Recherche par texte, pseudo, nom ou identifiant. Un clic sur un message montre le message
+   auquel il repond et ses reponses. "Exporter" cree un dossier dans "exports" avec les fichiers
+   CSV, un manifeste et les empreintes SHA-256. "Verifier un export" controle qu'aucun fichier
+   n'a ete modifie depuis.
+
+CE QUE L'OUTIL NE FAIT PAS
+   Il ne publie rien, ne rejoint aucun groupe, et ne lit pas les conversations privees ni les
+   discussions secretes. Il ne recupere pas ce qui a ete supprime avant son lancement.
+
+SI QUELQUE CHOSE NE FONCTIONNE PAS
+   - Un message d'erreur s'affiche et les details sont ecrits dans le dossier
+     %APPDATA%\VeilleTelegram (fichiers erreur_fatale.log et erreurs.log).
+   - Le journal de chaque dossier d'enquete est le fichier outil.log.
+   - Windows peut afficher "Windows a protege votre ordinateur" au premier lancement :
+     ne contournez pas cet avertissement. Demandez a votre service informatique de verifier
+     et, si approprie, d'autoriser le programme.
+
+Usage reserve au cadre de votre habilitation.
